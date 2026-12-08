@@ -1,5 +1,7 @@
 # fsm-compiler-check
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24968288.svg)](https://doi.org/10.5281/zenodo.24968288)
+
 ⚠️ 生成AI使用・要検証 / AI-assisted; verify.
 
 A checker for generating code token by token: **a state machine in the middle, the compiler at
@@ -107,6 +109,10 @@ Constraining generation by a grammar is well established for full languages: Out
 and llama.cpp GBNF grammars mask tokens a parser cannot accept. This repository is a small,
 fully checked example of a different split of the job — the machine answers fast, the compiler
 has the last word on everything that will be used as a refutation.
+
+## Citation
+
+See [CITATION.cff](CITATION.cff). DOI for 1.0.0: [10.5281/zenodo.24968288](https://doi.org/10.5281/zenodo.24968288).
 
 ## License
 
