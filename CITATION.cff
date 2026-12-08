@@ -6,7 +6,7 @@ authors:
   - name: "PureTearsDropped"
 license: 0BSD
 version: "1.0.0"
-date-released: "2026-12-07"
+date-released: "2026-12-08"
 repository-code: "https://github.com/PureTearsDropped/fsm-compiler-check"
 abstract: "A checker for a one-line, 26-token piece of Python. A state machine whose state is the stack of open constructs answers, by table look-up, whether a token may come after a prefix and whether the program may end; on 256,197 prefixes of random walks it agrees with CPython's codeop in every case. Because a wrong ban is costly when answers train a model and a wrong pass is cheap, the state machine's 'may come' is used as it is, every ban is confirmed by the compiler before it is used as a refutation, finished programs are always judged by the compiler, and the first refuted token of a failed program is found by binary search (syntax errors) or by the state machine's late mark checked against the compiler's error offset (errors visible only at the end, such as return outside a function or repeated names). Disagreements patch the state machine's table. Pure Python."
 keywords:
